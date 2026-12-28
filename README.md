@@ -96,11 +96,11 @@ Java Programming • Data Structures & Algorithms • Software Engineering • D
 <img src="https://img.shields.io/badge/Email-910029?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 
-<a href="https://www.linkedin.com/in/fathima-jamsath-7280a3397/">
+<a href="https://www.linkedin.com/in/fathima-jamsath-7280a3397/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-393F4B?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
-<a href="https://github.com/FathimaJamsath">
+<a href="https://github.com/FathimJamsath" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-393F4B?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
